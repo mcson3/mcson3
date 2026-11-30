@@ -1,4 +1,4 @@
-![Welcome Banner](./banner.png)
+![Welcome Banner](https://capsule-render.vercel.app/api?type=wave&height=180&color=1e293b&text=Welcome%20to%20mcson's%20GitHub!&fontColor=7dd3fc&fontSize=34&animation=twinkling)
 
 ### Welcome to mcson's GitHub! 👋
 
