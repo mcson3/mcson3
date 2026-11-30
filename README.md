@@ -1,13 +1,17 @@
 ![Welcome Banner](https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Welcome%20to%20mcson's%20GitHub!&fontColor=ffffff&fontSize=35&fontAlignY=38&animation=twinkling)
 
 
-안녕하세요!
-쓸고 닦고 조이며 다듬는 중인
+<div align="center">
+
+안녕하세요!<br>
+쓸고 닦고 조이며 다듬는 중인<br>
 **신입 개발자 손명찬입니다.**
 
 ✨ [**나의 포트폴리오 상세 페이지 보러 가기**](https://mcson3.github.io/mcson_portfolio/) ✨
 
 **Email:** myeongchanson@naver.com
+
+</div>
 
 ---
 
