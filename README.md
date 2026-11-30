@@ -3,6 +3,9 @@
 ### Welcome to mcson's GitHub! 👋
 
 웹 서비스를 만들고 다듬는 중인 **손명찬**입니다.  
+
+✨ **[나의 포트폴리오 상세 페이지 보러 가기]**(https://mcson3.github.io/mcson_portfolio/) ✨
+
 **Email:** myeongchanson@naver.com
 
 ---
