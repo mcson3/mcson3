@@ -3,7 +3,7 @@
 <div align="center">
 
 안녕하세요!<br>
-🔧 쓸고 닦고 조이며 다듬는 중인 🔧<br>
+쓸고 닦고 조이며 다듬는 중인<br>
 **신입 개발자 손명찬입니다.**
 
 <br>
@@ -18,9 +18,9 @@
 
 </div>
 
----
+<br>
 
-### Tech Stacks
+### 🖥️ Tech Stacks
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
@@ -28,15 +28,48 @@
 ![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
----
-
-### GitHub Stats
+<br>
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mcson3&layout=compact&theme=tokyonight&hide_border=true)
+
 ![mcson3's GitHub stats](https://github-readme-stats.vercel.app/api?username=mcson3&show_icons=true&theme=tokyonight&hide_border=true)
+
+<br>
+
+### 💾 Projects
+
+| 프로젝트 | 프로젝트 설명 | 기간 | 구분 | 참고 |
+| :---: | :---: | :---: | :---: | :---: |
+| [DADA](https://github.com/ensh12621/dada) | 취미 클래스 · 소모임 예약 및 관리자 정산 플랫폼 | 2026.11 ~ 2026.12 | 팀 프로젝트 (5인) | 관리자 모듈 전담 |
+| [mcson_portfolio](https://github.com/mcson3/mcson_portfolio) | 개인 개발자 웹 포트폴리오 사이트 | 2026.11 | 개인 프로젝트 | [배포 링크](https://mcson3.github.io/mcson_portfolio/) |
+| Coming Soon | 새로운 프로젝트 기획 및 개발 예정 | 진행 예정 | - | 업데이트 예정 |
+
+<br>
+
+### ⚙️ Algorithm
+
+- 추후 알고리즘 스터디 및 코딩 테스트 기록 업데이트 예정
+
+<br>
+
+### 🏃 Experiences
+
+- 추후 교육 및 대외활동 이력 업데이트 예정
+
+<br>
+
+### 📜 Certificates
+
+- 추후 취득 자격증 업데이트 예정
