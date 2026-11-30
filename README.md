@@ -1,4 +1,4 @@
-![Welcome Banner](https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=Welcome%20to%20mcson's%20GitHub!&fontColor=ffffff&fontSize=36&fontAlignY=38&animation=twinkling)
+![Welcome Banner](https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Welcome%20to%20mcson's%20GitHub!&fontColor=ffffff&fontSize=35&fontAlignY=38&animation=twinkling)
 
 
 안녕하세요!
