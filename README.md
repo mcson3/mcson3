@@ -1,6 +1,13 @@
-### Hello, I'm mcson 👋
+<!-- 상단 배너가 있다면 이 위치에 이미지 태그를 넣으세요 -->
 
-Building clean web apps & tinkering with code.
+### Welcome to mcson's GitHub! 👋
+
+웹 서비스를 만들고 다듬는 중인 **손명찬**입니다.  
+**Email:** myeongchanson@naver.com
+
+---
+
+### Tech Stacks
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
@@ -8,11 +15,15 @@ Building clean web apps & tinkering with code.
 ![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-<br>
+---
 
-![mcson3's GitHub stats](https://github-readme-stats.vercel.app/api?username=mcson3&show_icons=true&theme=tokyonight&hide_border=true)
+### GitHub Stats
+
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mcson3&layout=compact&theme=tokyonight&hide_border=true)
+![mcson3's GitHub stats](https://github-readme-stats.vercel.app/api?username=mcson3&show_icons=true&theme=tokyonight&hide_border=true)
