@@ -3,7 +3,7 @@
 Java와 Spring 기반의 서버 구조와 관계형 데이터베이스 설계를 중심으로 웹 서비스를 만듭니다.
 화면 뒤에서 일어나는 **데이터 정합성**, **권한·세션 제어**, **예외 상황 방어**를 먼저 고민합니다.
 
-- **Portfolio:** `http://localhost:8080`
+- **Portfolio:** 'https://mcson3.github.io/mcson_portfolio/'
 - **Contact:** myeongchanson@naver.com
 
 ---
