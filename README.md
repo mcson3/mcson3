@@ -7,7 +7,7 @@
 **신입 개발자 손명찬입니다.**
 
 📧 **Contact**<br>
-[![Email](https://img.shields.io/badge/myeongchanson@naver.com-181717?style=flat-square&logo=maildotru&logoColor=white)](mailto:myeongchanson@naver.com)
+[![Email](https://img.shields.io/badge/myeongchanson@naver.com-181717?style=flat-square&logo=maildotru&logoColor=white)](mailto:myeongchanson@naver.com) [![Surfit](https://img.shields.io/badge/Surfit-000000?style=flat-square&logoColor=white)](https://my.surfit.io/w/1826972752)
 
 👋 **About me**<br>
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://mcson3.github.io/mcson_portfolio/)
