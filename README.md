@@ -6,12 +6,8 @@
 쓸고 닦고 조이며 다듬는 중인<br>
 **신입 개발자 손명찬입니다.**
 
-<br>
-
 📧 **Contact**<br>
 [![Email](https://img.shields.io/badge/myeongchanson@naver.com-181717?style=flat-square&logo=maildotru&logoColor=white)](mailto:myeongchanson@naver.com)
-
-<br>
 
 👋 **About me**<br>
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://mcson3.github.io/mcson_portfolio/)
