@@ -1,4 +1,4 @@
-**<!-- 상단 배너가 있다면 이 위치에 이미지 태그를 넣으세요 -->**
+![Welcome Banner](./banner.png)
 
 ### Welcome to mcson's GitHub! 👋
 
