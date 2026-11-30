@@ -53,7 +53,6 @@
 | 프로젝트 | 프로젝트 설명 | 기간 | 구분 | 참고 |
 | :---: | :---: | :---: | :---: | :---: |
 | [DADA](https://github.com/ensh12621/dada) | 취미 클래스 · 소모임 예약 및 관리자 정산 플랫폼 | 2026.11 ~ 2026.12 | 팀 프로젝트 (5인) | 클래스 및 관리자 모듈 전담 |
-| [mcson_portfolio](https://github.com/mcson3/mcson_portfolio) | 개인 개발자 웹 포트폴리오 사이트 | 2026.11 | 개인 프로젝트 | [링크](https://mcson3.github.io/mcson_portfolio/) |
 | Coming Soon | 새로운 프로젝트 기획 및 개발 예정 | 진행 예정 | - | 업데이트 예정 |
 
 <br>
