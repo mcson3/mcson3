@@ -46,8 +46,6 @@
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claudecode&logoColor=white)
 ![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=flat-square&logo=perplexity&logoColor=white)
-![Flowstep](https://img.shields.io/badge/Flowstep-111827?style=flat-square&logoColor=white)
-![admanage.ai](https://img.shields.io/badge/admanage.ai-111827?style=flat-square&logoColor=white)
 
 **Tools**
 
