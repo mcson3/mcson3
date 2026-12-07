@@ -16,8 +16,19 @@
 
 <br>
 
-### 🖥️ Tech Stacks
+### 🛠 Tech Stack
 
+<!--
+  [설명] 기술 스택을 "분야별"로 나눠서 보여주는 부분이에요.
+  **Backend** 처럼 별 두 개(**)로 감싸면 굵은 글씨가 되어 작은 제목 역할을 해요.
+  아래 ![이름](주소) 한 줄이 "기술 이름표(뱃지)" 한 개예요.
+  새로 배운 기술이 생기면, 같은 모양의 줄을 하나 복사해서 이름과 색깔 코드만 바꿔 넣으면 돼요.
+  이 설명 글(느낌표와 화살표로 감싼 부분)은 README 화면에는 보이지 않아요.
+-->
+
+**Backend**
+
+<!-- 서버(눈에 안 보이는 부분)와 데이터베이스(DB)에서 쓰는 기술이에요. -->
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -25,12 +36,18 @@
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
+**Frontend**
+
+<!-- 사용자가 눈으로 보는 화면(웹페이지)을 만들 때 쓰는 기술이에요. -->
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 
+**Tools**
+
+<!-- 코드를 쓰고 관리할 때 도와주는 도구예요. -->
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
