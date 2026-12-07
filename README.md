@@ -47,7 +47,6 @@
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claudecode&logoColor=white)
 ![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=flat-square&logo=perplexity&logoColor=white)
 ![Flowstep](https://img.shields.io/badge/Flowstep-111827?style=flat-square&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![admanage.ai](https://img.shields.io/badge/admanage.ai-111827?style=flat-square&logoColor=white)
 
 **Tools**
@@ -57,6 +56,7 @@
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Uizard](https://img.shields.io/badge/Uizard-5E43F3?style=flat-square&logoColor=white)
 ![ERDCloud](https://img.shields.io/badge/ERDCloud-1E6EF0?style=flat-square)
 
