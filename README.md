@@ -4,7 +4,7 @@
 
 안녕하세요!<br>
 쓸고 닦고 조이며 다듬는 중인<br>
-**개발자 손명찬입니다.**
+**신입 개발자 손명찬입니다.**
 
 📧 **Contact**<br>
 [![Email](https://img.shields.io/badge/myeongchanson@naver.com-181717?style=flat-square&logo=maildotru&logoColor=white)](mailto:myeongchanson@naver.com) [![Surfit](https://img.shields.io/badge/Surfit-000000?style=flat-square&logoColor=white)](https://my.surfit.io/w/1826972752)
