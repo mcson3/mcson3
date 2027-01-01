@@ -35,6 +35,9 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 ![Lombok](https://img.shields.io/badge/Lombok-BC4521?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
 **Frontend**
 
@@ -44,6 +47,8 @@
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Database**
 
@@ -87,17 +92,20 @@
 
 ### ☕ [PromptLog](https://github.com/mcson3/PromptLog)
 
-> 심야 코딩 카페 무드의 개발자 AI 프롬프트 아카이브 & 커뮤니티 | 개인 프로젝트 (1인) | 2026.12.30 ~ 2026.01.08
+> 심야 코딩 카페 무드의 개발자 AI 프롬프트 아카이브 & 커뮤니티 | 개인 프로젝트 (1인) | 2026.12.28 ~ 2027.01.08
 
-`React` `Vite` `Tailwind CSS` `FastAPI (예정)` `Oracle DB (예정)` `JWT (예정)`
+`React` `Vite` `Tailwind CSS` `FastAPI` `Oracle DB` `JWT` `OpenAI · Claude · Gemini API`
 
-**현재 완료: 프론트엔드 UI/UX (더미 데이터 기반)**
+**담당: 기획 / 디자인 / 프론트엔드 / 백엔드 전체**
 
-- **3단 레이아웃 & 뷰 전환** — 좌측 필터(내 공간·카테고리·AI 모델), 중앙 1열 타임라인 ↔ 2열 컴팩트 카드 뷰 전환, 우측 심야 라운지 노트 및 베스트 TOP 3
-- **`{{변수}}` 라이브 입력기** — 본문 내 중괄호 변수를 자동 인식해 실시간 입력 폼을 생성하고 원클릭 복사 지원
-- **AI 연동 대비 UI** — 상세 모달 Playground(모델 선택·로딩·메타 정보 표시) 및 작성 모달 AI 태그 추천 / 개선 제안 UI 구현 (`llmMock.js` 분리)
-- **리믹스(Fork & Remix)** — 기존 프롬프트를 변형해 공유하고 원본 출처(`@작성자`) 자동 표기
-- **추후 업데이트 예정** — FastAPI(Python) 백엔드 구축, Oracle DB 연동, JWT 인증, 실제 LLM API 연결 및 배포
+- **프롬프트 탐색 & 리믹스** — 3단 레이아웃에서 필터·검색·정렬, `{{변수}}` 입력값 실시간 반영과 원클릭 복사, 원본 출처를 표시하는 리믹스
+- **AI 실행 & 태그 추천** — GPT·Claude·Gemini로 프롬프트를 실행하고 태그와 카테고리를 추천, 개인 API 키(BYOK) 우선 사용 및 일일 무료 횟수 제한
+- **JWT 인증 & 실시간 권한 검증** — 권한과 계정 상태를 요청마다 DB에서 확인해 권한 회수와 계정 정지를 즉시 반영
+- **커뮤니티** — 좋아요·북마크·댓글·팔로우·알림, 한 줄 글과 응원을 나누는 심야 라운지 노트
+- **관리자 대시보드** — 신고 처리와 복구, 1:1 문의 답변, 회원·콘텐츠 관리, LLM 사용량 등 KPI 조회
+- Oracle DB 14개 테이블 설계
+- 트러블슈팅: 라운지 중복 응원을 복합 PK와 행 잠금으로 방지
+- 트러블슈팅: 이미지 파일을 DB 커밋 후에 정리하고, 경로 검증으로 업로드 폴더 밖의 파일 삭제를 차단
 
 <br>
 
